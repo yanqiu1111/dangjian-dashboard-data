@@ -1,9 +1,8 @@
 name: update-topic-candidates
 
-# 每周一北京时间 08:40（UTC 00:40）自动统计一次；也可手动触发
+# 热词候选题已并入每日 update.yml（随要闻一起更新）；
+# 本工作流保留用于脚本改动或手动触发时单独重算
 on:
-  schedule:
-    - cron: '40 0 * * 1'
   push:
     branches: [main]
     paths:
@@ -15,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: update-topic-candidates
+  group: update-news-data
   cancel-in-progress: false
 
 jobs:
@@ -42,6 +41,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "候选题无变化，本次不提交"
           else
-            git commit -m "data: 更新每周热词候选题 $(TZ=Asia/Shanghai date +%F)"
+            git commit -m "data: 更新近期热词候选题 $(TZ=Asia/Shanghai date +%F)"
             git push
           fi
