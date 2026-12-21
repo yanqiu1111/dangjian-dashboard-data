@@ -46,5 +46,6 @@ jobs:
             echo "数据无变化，本次不提交"
           else
             git commit -m "data: 更新党建资讯与近期热词 $(TZ=Asia/Shanghai date +%F)"
+            git pull --rebase origin main
             git push
           fi
