@@ -1,6 +1,6 @@
 name: update-news-data
 
-# 每天北京时间 08:00（UTC 00:00）自动抓取一次；也支持手动触发
+# 每天北京时间 08:00（UTC 00:00）自动抓取一次要闻，并同步重算「近期热词」；也支持手动触发
 on:
   schedule:
     - cron: '0 0 * * *'
@@ -34,14 +34,17 @@ jobs:
       - name: Run scraper
         run: node scraper.mjs
 
+      - name: Run topic candidates
+        run: node topic_candidates.mjs
+
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/latest.json
+          git add data/latest.json data/topic_candidates.json data/topic_candidates.md
           if git diff --cached --quiet; then
             echo "数据无变化，本次不提交"
           else
-            git commit -m "data: 更新党建资讯 $(TZ=Asia/Shanghai date +%F)"
+            git commit -m "data: 更新党建资讯与近期热词 $(TZ=Asia/Shanghai date +%F)"
             git push
           fi
