@@ -1,12 +1,13 @@
 name: update-news-data
 
-# 定时抓取已改由豆包云端定时任务负责（每天北京时间 10:45、21:00 准点更新，并同步重算「近期热词」）；
-# 本工作流不再设 schedule，仅在手动触发或抓取脚本 scraper.mjs 变动时运行
+# 定时抓取由豆包云端定时任务负责：每天北京时间 10:45、21:00 云端任务更新 .github/refresh-trigger.txt 触发本工作流，
+# 立即抓取要闻并同步重算「近期热词」。本工作流不设 schedule，也支持手动触发。
 on:
   push:
     branches: [main]
     paths:
       - 'scraper.mjs'
+      - '.github/refresh-trigger.txt'
   workflow_dispatch:
 
 permissions:
