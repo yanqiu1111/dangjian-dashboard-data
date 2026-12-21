@@ -1,15 +1,12 @@
 name: update-news-data
 
-# 每天北京时间 10:45（UTC 02:45）和 21:00（UTC 13:00）各自动抓取一次要闻，并同步重算「近期热词」；也支持手动触发
+# 定时抓取已改由豆包云端定时任务负责（每天北京时间 10:45、21:00 准点更新，并同步重算「近期热词」）；
+# 本工作流不再设 schedule，仅在手动触发或抓取脚本 scraper.mjs 变动时运行
 on:
-  schedule:
-    - cron: '45 2 * * *'  # 北京时间 10:45
-    - cron: '0 13 * * *'  # 北京时间 21:00
   push:
     branches: [main]
     paths:
       - 'scraper.mjs'
-      - '.github/workflows/update.yml'
   workflow_dispatch:
 
 permissions:
