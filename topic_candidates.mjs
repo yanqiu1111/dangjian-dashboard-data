@@ -1,4 +1,4 @@
-// 每周热词候选题生成器（Node 20+，零依赖）
+// 近期热词候选题生成器（Node 20+，零依赖，每天随要闻自动重算）
 // 读取 data/latest.json 里最近 14 天的要闻标题，按「主题词表」统计本周高频主题，输出候选选题：
 //   data/topic_candidates.json  —— 供网页「热点专题」页展示，也供人工确认后转正成正式专题
 //   data/topic_candidates.md    —— 方便在 GitHub 上直接看的一份清单
@@ -142,7 +142,7 @@ const out = {
     period: { start: startDate, end: anchor },
     window_days: WINDOW_DAYS,
     news_count: news.length,
-    note: '每周一 08:40（北京时间）自动从近期要闻标题统计热词，只作选题参考；确认口径后再加入正式专题。'
+    note: '每天随要闻更新自动从最近 14 天要闻标题统计热词，只作选题参考；确认口径后再加入正式专题。'
   },
   existing_topics: EXISTING_TOPICS.map(t => t.name),
   candidates
@@ -153,7 +153,7 @@ fs.writeFileSync(path.join(OUT_DIR, 'topic_candidates.json'), JSON.stringify(out
 
 /* Markdown 清单 */
 const md = [];
-md.push('# 党建工作台 · 本周热词候选题');
+md.push('# 党建工作台 · 近期热词候选题');
 md.push('');
 md.push(`- 生成时间：${generatedAt}（UTC）`);
 md.push(`- 统计范围：${startDate} ~ ${anchor}（最近 ${WINDOW_DAYS} 天，共 ${news.length} 条要闻）`);
@@ -168,7 +168,7 @@ candidates.forEach((c, i) => {
 md.push('');
 md.push('## 确认方式');
 md.push('');
-md.push('想转正哪个候选，把序号或主题名发我，确认口径后加入页面「热点专题」，并补上简介、怎么用、配套动作与原文链接；不确认就只留作参考，下周自动覆盖。');
+md.push('想转正哪个候选，把序号或主题名发我，确认口径后加入页面「热点专题」，并补上简介、怎么用、配套动作与原文链接；不确认就只留作参考，下次随要闻更新自动覆盖。');
 md.push('');
 fs.writeFileSync(path.join(OUT_DIR, 'topic_candidates.md'), md.join('\n'), 'utf8');
 
