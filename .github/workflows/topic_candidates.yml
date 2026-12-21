@@ -42,5 +42,6 @@ jobs:
             echo "候选题无变化，本次不提交"
           else
             git commit -m "data: 更新近期热词候选题 $(TZ=Asia/Shanghai date +%F)"
+            git pull --rebase origin main
             git push
           fi
