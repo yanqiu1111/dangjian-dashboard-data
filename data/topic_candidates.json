@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T02:46:15.258Z",
+    "generated_at": "2026-12-28T13:02:13.288Z",
     "period": {
       "start": "2026-12-15",
       "end": "2026-12-28"
     },
     "window_days": 14,
-    "news_count": 506,
+    "news_count": 521,
     "note": "每天随要闻更新自动从最近 14 天要闻标题统计热词，只作选题参考；确认口径后再加入正式专题。"
   },
   "existing_topics": [
@@ -49,6 +49,37 @@
           "url": "http://theory.people.com.cn/n1/2026/1225/c40531-40857682.html",
           "date": "2026-12-25",
           "source": "人民网 · 理论"
+        }
+      ]
+    },
+    {
+      "word": "宣传思想文化工作",
+      "count": 13,
+      "days": 6,
+      "samples": [
+        {
+          "title": "优秀文艺作品离不开优秀传统文化的丰厚滋养",
+          "url": "https://www.qstheory.cn/20261228/bd7259abc48848329a08e6324d27384e/c.html",
+          "date": "2026-12-28",
+          "source": "求是网"
+        },
+        {
+          "title": "牢固树立马克思主义文艺观",
+          "url": "https://www.qstheory.cn/20261228/d1845fc7c210401aa8e5808a02161d94/c.html",
+          "date": "2026-12-28",
+          "source": "求是网"
+        },
+        {
+          "title": "增强文艺创新创造活力",
+          "url": "https://www.qstheory.cn/20261227/56ab1a51229c47019600b8218442cd52/c.html",
+          "date": "2026-12-27",
+          "source": "求是网"
+        },
+        {
+          "title": "学好用好《习近平文化文选》 扎实推进文化强国建设",
+          "url": "https://www.12371.cn/2026/12/25/ARTI1798160113879130.shtml",
+          "date": "2026-12-25",
+          "source": "共产党员网 · 最新发布"
         }
       ]
     },
@@ -142,37 +173,6 @@
           "url": "https://www.12371.cn/2026/12/19/ARTI1797642961729524.shtml",
           "date": "2026-12-19",
           "source": "共产党员网 · 最新发布"
-        }
-      ]
-    },
-    {
-      "word": "宣传思想文化工作",
-      "count": 11,
-      "days": 5,
-      "samples": [
-        {
-          "title": "增强文艺创新创造活力",
-          "url": "https://www.qstheory.cn/20261227/56ab1a51229c47019600b8218442cd52/c.html",
-          "date": "2026-12-27",
-          "source": "求是网"
-        },
-        {
-          "title": "学好用好《习近平文化文选》 扎实推进文化强国建设",
-          "url": "https://www.12371.cn/2026/12/25/ARTI1798160113879130.shtml",
-          "date": "2026-12-25",
-          "source": "共产党员网 · 最新发布"
-        },
-        {
-          "title": "学好用好《习近平文化文选》 扎实推进文化强国建设（深入学习贯彻习近平新时代中国特色社会主义思想）",
-          "url": "http://theory.people.com.cn/n1/2026/1225/c40531-40857712.html",
-          "date": "2026-12-25",
-          "source": "人民网 · 理论"
-        },
-        {
-          "title": "让文艺与时代同行、与人民同心",
-          "url": "https://www.qstheory.cn/20261225/c4faff74545c433b9487b44e3e9d384f/c.html",
-          "date": "2026-12-25",
-          "source": "求是网"
         }
       ]
     },
