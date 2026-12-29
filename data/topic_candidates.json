@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T02:45:59.707Z",
+    "generated_at": "2026-12-29T13:05:55.804Z",
     "period": {
       "start": "2026-12-16",
       "end": "2026-12-29"
     },
     "window_days": 14,
-    "news_count": 508,
+    "news_count": 526,
     "note": "每天随要闻更新自动从最近 14 天要闻标题统计热词，只作选题参考；确认口径后再加入正式专题。"
   },
   "existing_topics": [
@@ -49,6 +49,37 @@
           "url": "http://theory.people.com.cn/n1/2026/1225/c40531-40857682.html",
           "date": "2026-12-25",
           "source": "人民网 · 理论"
+        }
+      ]
+    },
+    {
+      "word": "交通物流与重大工程",
+      "count": 10,
+      "days": 7,
+      "samples": [
+        {
+          "title": "全国铁路定新图开新线 流动中国添活力",
+          "url": "https://www.qstheory.cn/20261229/d8fa6469f78a4910bca971d1ae023b3a/c.html",
+          "date": "2026-12-29",
+          "source": "求是网"
+        },
+        {
+          "title": "交通运输部台湾岛以东海域海上交通专项执法圆满结束",
+          "url": "https://www.qstheory.cn/20261227/fddd3715ebf445978d935aa326a19716/c.html",
+          "date": "2026-12-27",
+          "source": "求是网"
+        },
+        {
+          "title": "平陆运河通航百日 货运量超500万吨",
+          "url": "http://cpc.people.com.cn/n1/2026/1225/c64387-40857691.html",
+          "date": "2026-12-25",
+          "source": "人民网 · 中国共产党新闻网"
+        },
+        {
+          "title": "政策解读丨攻坚多式联运 推动物流降本",
+          "url": "http://cpc.people.com.cn/n1/2026/1224/c64387-40857093.html",
+          "date": "2026-12-24",
+          "source": "人民网 · 中国共产党新闻网"
         }
       ]
     },
@@ -111,37 +142,6 @@
           "url": "https://www.12371.cn/2026/12/19/ARTI1797642961729524.shtml",
           "date": "2026-12-19",
           "source": "共产党员网 · 最新发布"
-        }
-      ]
-    },
-    {
-      "word": "交通物流与重大工程",
-      "count": 9,
-      "days": 6,
-      "samples": [
-        {
-          "title": "交通运输部台湾岛以东海域海上交通专项执法圆满结束",
-          "url": "https://www.qstheory.cn/20261227/fddd3715ebf445978d935aa326a19716/c.html",
-          "date": "2026-12-27",
-          "source": "求是网"
-        },
-        {
-          "title": "平陆运河通航百日 货运量超500万吨",
-          "url": "http://cpc.people.com.cn/n1/2026/1225/c64387-40857691.html",
-          "date": "2026-12-25",
-          "source": "人民网 · 中国共产党新闻网"
-        },
-        {
-          "title": "政策解读丨攻坚多式联运 推动物流降本",
-          "url": "http://cpc.people.com.cn/n1/2026/1224/c64387-40857093.html",
-          "date": "2026-12-24",
-          "source": "人民网 · 中国共产党新闻网"
-        },
-        {
-          "title": "今年交通固定资产投资预计完成3.4万亿元",
-          "url": "https://www.dswxyjy.org.cn/n1/2026/1223/c423712-40856209.html",
-          "date": "2026-12-23",
-          "source": "中央党史和文献研究院"
         }
       ]
     },
